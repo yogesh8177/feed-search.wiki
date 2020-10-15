@@ -29,3 +29,14 @@ GITHUB_USERNAME: joesmith
 # Follow logs
 
 `heroku logs`
+
+# ENV variables for our project
+
+```
+NEWS_API_KEY=<api key>
+IAM_ACCESS_KEY_ID=<secret id>
+IAM_SECRET_KEY=<secret key>
+S3_BUCKET=<bucket name>
+NODE_ENV=test|github|docker|production
+```
+
