@@ -7,3 +7,5 @@
 
 1. `docker stack deploy --compose-file docker-compose-prod.yml heroesApp`
 1. `docker stack services heroesApp`
+
+> Note: find the prod docker-compose file in branch production/docker
