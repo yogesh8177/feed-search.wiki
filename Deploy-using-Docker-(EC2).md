@@ -1,5 +1,11 @@
+# Setup the repository on EC2
+1. `git clone https://github.com/yogesh8177/feed-search.git`
+1. `git checkout production/docker`
+1. `touch .env-web`
+1. `touch .env-voting` 
+
 # Steps to deploy (Non Swarm mode)
-1.  `docker run -d -p 8000:8000 --env-file .env yogesh8177/heroes-web-prod:380`
+1.  `docker run -d -p 8000:8000 --env-file .env-web yogesh8177/heroes-web-prod:380`
 
 > Note: Make sure you have your .env file in current directory
 
